@@ -1,0 +1,567 @@
+{
+  "schema": "karin-studio/project-v2",
+  "id": "cornet",
+  "name": "Cornet",
+  "character_card": "export/card/Cornet.md",
+  "params_file": "params.json",
+  "rig": {
+    "kind": "local_ik",
+    "armature": "Armature",
+    "control_rig": false
+  },
+  "metrics": {
+    "leg_len_m": 0.3747819578619417,
+    "arm_len_m": 0.24506437966536518,
+    "hips_height_m": 0.3407193904646414,
+    "armature_scale": 1.0
+  },
+  "roles": {
+    "hips": "Hips",
+    "spine": "Spine",
+    "chest": "Chest",
+    "neck": "Neck",
+    "head": "Head",
+    "left_shoulder": "Shoulder.L",
+    "right_shoulder": "Shoulder.R",
+    "left_upper_arm": "UpperArm.L",
+    "right_upper_arm": "UpperArm.R",
+    "left_lower_arm": "LowerArm.L",
+    "right_lower_arm": "LowerArm.R",
+    "left_hand": "Hand.L",
+    "right_hand": "Hand.R",
+    "left_upper_leg": "UpperLeg.L",
+    "right_upper_leg": "UpperLeg.R",
+    "left_lower_leg": "LowerLeg.L",
+    "right_lower_leg": "LowerLeg.R",
+    "left_foot": "Foot.L",
+    "right_foot": "Foot.R"
+  },
+  "actions": {
+    "clips": [
+      "Run"
+    ],
+    "base_order": [
+      "Run",
+      "Walk"
+    ]
+  },
+  "garments": [
+    {
+      "name": "gown",
+      "kind": "LAYERED_DRESS",
+      "template": "NEDO_CANVAS_BALANCED",
+      "rule": "cloth_solver",
+      "source_object": "Gown_baked",
+      "cloth_object": "gown_cloth",
+      "pin_group": "Support",
+      "pin_target": "Body2_baked",
+      "pin_mode": "HARD",
+      "colliders": [
+        "Body2_baked",
+        "Shoes_baked"
+      ],
+      "cloth_preset": "COTTON",
+      "pins": 806
+    },
+    {
+      "name": "dress",
+      "kind": "LAYERED_DRESS",
+      "template": "NEDO_COTTON_BALANCED",
+      "rule": "cloth_solver",
+      "source_object": "Dress_baked",
+      "cloth_object": "dress_cloth",
+      "pin_group": "Support",
+      "pin_target": "Body2_baked",
+      "pin_mode": "HARD",
+      "colliders": [
+        "Body2_baked",
+        "Shoes_baked"
+      ],
+      "cloth_preset": "COTTON",
+      "pins": 231
+    }
+  ],
+  "secondary": [
+    {
+      "bone": "Cheek.L",
+      "kind": "cheek",
+      "amp_deg": 1.1,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Cheek.L.001",
+      "kind": "cheek",
+      "amp_deg": 1.25,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Cheek.L.001_end",
+      "kind": "cheek",
+      "amp_deg": 1.4,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Cheek.R",
+      "kind": "cheek",
+      "amp_deg": 1.55,
+      "freq": 2,
+      "lag": 2.05,
+      "shift": 0.33,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Cheek.R.001",
+      "kind": "cheek",
+      "amp_deg": 1.7,
+      "freq": 2,
+      "lag": 2.4,
+      "shift": 0.44,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Cheek.R.001_end",
+      "kind": "cheek",
+      "amp_deg": 1.85,
+      "freq": 2,
+      "lag": 2.75,
+      "shift": 0.0,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair.Root",
+      "kind": "hair",
+      "amp_deg": 1.93,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.0,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairAhoge.001",
+      "kind": "hair",
+      "amp_deg": 2.19,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairAhoge.002",
+      "kind": "hair",
+      "amp_deg": 2.45,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairAhoge.002_end",
+      "kind": "hair",
+      "amp_deg": 2.71,
+      "freq": 2,
+      "lag": 2.05,
+      "shift": 0.33,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairBack.001",
+      "kind": "hair",
+      "amp_deg": 2.98,
+      "freq": 2,
+      "lag": 2.4,
+      "shift": 0.44,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairBack.002",
+      "kind": "hair",
+      "amp_deg": 3.24,
+      "freq": 2,
+      "lag": 2.75,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairBack.003",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.1,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairBack.004",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.45,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairBack.004_end",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.33,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairFront.001",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.44,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairFront.002",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairFront.002_end",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.05,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairOsage.R.001",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.4,
+      "shift": 0.22,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairOsage.R.002",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.75,
+      "shift": 0.33,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairOsage.R.003",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.1,
+      "shift": 0.44,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairOsage.R.003_end",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.45,
+      "shift": 0.0,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairSide.L.001",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairSide.L.002",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairSide.L.002_end",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.33,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairSide.R.001",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.05,
+      "shift": 0.44,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairSide.R.002",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.4,
+      "shift": 0.0,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "HairSide.R.002_end",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.75,
+      "shift": 0.11,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Ribbon.L.001",
+      "kind": "ribbon",
+      "amp_deg": 2.48,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Ribbon.L.002",
+      "kind": "ribbon",
+      "amp_deg": 2.81,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Ribbon.L.002_end",
+      "kind": "ribbon",
+      "amp_deg": 3.15,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Ribbon.R.001",
+      "kind": "ribbon",
+      "amp_deg": 3.49,
+      "freq": 2,
+      "lag": 2.05,
+      "shift": 0.33,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Ribbon.R.002",
+      "kind": "ribbon",
+      "amp_deg": 3.83,
+      "freq": 2,
+      "lag": 2.4,
+      "shift": 0.44,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Ribbon.R.002_end",
+      "kind": "ribbon",
+      "amp_deg": 4.16,
+      "freq": 2,
+      "lag": 2.75,
+      "shift": 0.0,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "ExElbow.L",
+      "kind": "ribbon",
+      "amp_deg": 4.5,
+      "freq": 2,
+      "lag": 3.1,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "ExElbow.L_end",
+      "kind": "ribbon",
+      "amp_deg": 4.5,
+      "freq": 2,
+      "lag": 3.45,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "ExElbow.R",
+      "kind": "ribbon",
+      "amp_deg": 4.5,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.33,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "ExElbow.R_end",
+      "kind": "ribbon",
+      "amp_deg": 4.5,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.44,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    }
+  ],
+  "export_dir": "export",
+  "textures_dir": "export/textures",
+  "textures": {
+    "Body": "export/textures/Body_4096.png",
+    "Body2": "export/textures/Body_4096.png",
+    "Cheek": "export/textures/Cheek_4096.png",
+    "Bread": "export/textures/Bread_4096.png",
+    "Cloth": "export/textures/Cloth_4096.png",
+    "Eyebrow": "export/textures/Body_4096.png",
+    "Hair": "export/textures/Hair_1024.png"
+  },
+  "materials": {
+    "Body": {
+      "definition": "Body",
+      "texture": "export/textures/Body_4096.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.0014
+    },
+    "Body2": {
+      "definition": "Body",
+      "texture": "export/textures/Body_4096.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.0014
+    },
+    "Cheek": {
+      "definition": "Cheek",
+      "texture": "export/textures/Cheek_4096.png",
+      "alpha_mode": "BLENDED",
+      "alpha_mode_id": 2,
+      "outline_width_m": 0.00138
+    },
+    "Bread": {
+      "definition": "Bread",
+      "texture": "export/textures/Bread_4096.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.0014
+    },
+    "Cloth": {
+      "definition": "Cloth",
+      "texture": "export/textures/Cloth_4096.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.0014
+    },
+    "Eyebrow": {
+      "definition": "Body",
+      "texture": "export/textures/Body_4096.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.0014
+    },
+    "Hair": {
+      "definition": "Hair",
+      "texture": "export/textures/Hair_1024.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.0014
+    }
+  },
+  "export_glb": "export/cornet_run.glb"
+}

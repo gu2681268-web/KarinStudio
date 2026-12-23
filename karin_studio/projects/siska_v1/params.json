@@ -1,0 +1,449 @@
+{
+  "schema": "karin-studio/params-v1",
+  "character": "Siska_v1",
+  "card": "Siska_v1.md",
+  "model_metrics": {
+    "leg_len_m": 0.3154639989176404,
+    "arm_len_m": 0.24789453669815129,
+    "hips_height_m": 0.36619054377853616,
+    "armature_scale": 0.009999999776482582
+  },
+  "motions": {
+    "Run": {
+      "clip": "Run",
+      "parameters": {
+        "frames": {
+          "value": 14,
+          "unit": "frames",
+          "min": 10,
+          "max": 24,
+          "step": 1,
+          "integer": true,
+          "tunable": true,
+          "group": "timing",
+          "desc": "一个跑步循环的帧数"
+        },
+        "fps": {
+          "value": 24,
+          "unit": "fps",
+          "min": 12,
+          "max": 60,
+          "step": 1,
+          "integer": true,
+          "tunable": false,
+          "group": "timing",
+          "desc": "采样帧率"
+        },
+        "duty": {
+          "value": 0.42,
+          "unit": "1",
+          "min": 0.3,
+          "max": 0.48,
+          "step": 0.01,
+          "integer": false,
+          "tunable": true,
+          "group": "timing",
+          "desc": "单脚支撑占周期的比例；越小腾空越长"
+        },
+        "step_ratio": {
+          "value": 0.88,
+          "unit": "leg_len",
+          "min": 0.55,
+          "max": 1.0,
+          "step": 0.01,
+          "integer": false,
+          "tunable": true,
+          "group": "stride",
+          "desc": "半步长 / 腿长"
+        },
+        "lift_ratio": {
+          "value": 0.2,
+          "unit": "leg_len",
+          "min": 0.1,
+          "max": 0.42,
+          "step": 0.01,
+          "integer": false,
+          "tunable": true,
+          "group": "stride",
+          "desc": "摆动脚抬脚高度 / 腿长"
+        },
+        "arm_swing_ratio": {
+          "value": 0.4,
+          "unit": "arm_len",
+          "min": 0.15,
+          "max": 0.7,
+          "step": 0.01,
+          "integer": false,
+          "tunable": true,
+          "group": "upper_body",
+          "desc": "手臂前后摆幅 / 臂长"
+        },
+        "hip_bob_m": {
+          "value": 0.012,
+          "unit": "m",
+          "min": 0.0,
+          "max": 0.04,
+          "step": 0.001,
+          "integer": false,
+          "tunable": true,
+          "group": "upper_body",
+          "desc": "重心上下弹动幅度"
+        },
+        "stance_sink_m": {
+          "value": 0.01,
+          "unit": "m",
+          "min": 0.0,
+          "max": 0.035,
+          "step": 0.001,
+          "integer": false,
+          "tunable": true,
+          "group": "stride",
+          "desc": "支撑中期屈膝下沉"
+        },
+        "torso_twist_deg": {
+          "value": 9.0,
+          "unit": "deg",
+          "min": 0.0,
+          "max": 20.0,
+          "step": 0.5,
+          "integer": false,
+          "tunable": true,
+          "group": "upper_body",
+          "desc": "躯干扭转幅度"
+        },
+        "lean_deg": {
+          "value": 6.0,
+          "unit": "deg",
+          "min": 0.0,
+          "max": 16.0,
+          "step": 0.5,
+          "integer": false,
+          "tunable": true,
+          "group": "upper_body",
+          "desc": "躯干前倾角"
+        },
+        "hip_yaw_deg": {
+          "value": 5.0,
+          "unit": "deg",
+          "min": 0.0,
+          "max": 12.0,
+          "step": 0.5,
+          "integer": false,
+          "tunable": true,
+          "group": "upper_body",
+          "desc": "骨盆左右摆转幅度"
+        },
+        "hip_roll_deg": {
+          "value": 2.5,
+          "unit": "deg",
+          "min": 0.0,
+          "max": 8.0,
+          "step": 0.25,
+          "integer": false,
+          "tunable": true,
+          "group": "upper_body",
+          "desc": "骨盆侧倾幅度"
+        },
+        "arm_out": {
+          "value": 0.3,
+          "unit": "arm_len",
+          "min": 0.15,
+          "max": 0.45,
+          "step": 0.01,
+          "integer": false,
+          "tunable": true,
+          "group": "upper_body",
+          "desc": "手臂 IK 目标向外偏移 / 臂长"
+        },
+        "arm_drop": {
+          "value": 0.7,
+          "unit": "arm_len",
+          "min": 0.45,
+          "max": 0.95,
+          "step": 0.01,
+          "integer": false,
+          "tunable": false,
+          "group": "upper_body",
+          "desc": "手臂 IK 目标向下偏移 / 臂长"
+        },
+        "reach_ratio": {
+          "value": 0.995,
+          "unit": "1",
+          "min": 0.96,
+          "max": 0.999,
+          "step": 0.001,
+          "integer": false,
+          "tunable": false,
+          "group": "stride",
+          "desc": "腿最大伸展占腿长比例"
+        },
+        "secondary_scale": {
+          "value": 1.0,
+          "unit": "1",
+          "min": 0.0,
+          "max": 1.5,
+          "step": 0.05,
+          "integer": false,
+          "tunable": true,
+          "group": "secondary",
+          "desc": "耳朵/头发/尾巴等次级运动整体缩放"
+        }
+      },
+      "metrics": {
+        "foot_slip_mm": 2.0,
+        "air_time_ratio_min": 0.08,
+        "air_time_ratio_max": 0.35,
+        "swing_clearance_min_m": 0.03,
+        "stance_ground_mm": 1.0,
+        "stance_lift_mm": 1.5,
+        "symmetry_max_ratio": 0.12,
+        "smoothness_max": 0.35,
+        "reach_margin_m": 0.0,
+        "min_fps": 12.0
+      },
+      "generator": "procedural_run_v1"
+    }
+  },
+  "cloth": {
+    "skirt": {
+      "template": "NEDO_COTTON_BALANCED",
+      "parameters": {
+        "density": {
+          "value": 0.2,
+          "tunable": true,
+          "group": "cloth",
+          "min": 0.05,
+          "max": 0.8,
+          "step": 0.05
+        },
+        "tri_ke": {
+          "value": 12.0,
+          "tunable": true,
+          "group": "cloth",
+          "min": 1.0,
+          "max": 200.0,
+          "step": 1.0
+        },
+        "tri_ka": {
+          "value": 24.0,
+          "tunable": true,
+          "group": "cloth",
+          "min": 1.0,
+          "max": 200.0,
+          "step": 1.0
+        },
+        "edge_ke": {
+          "value": 0.001,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "friction": {
+          "value": 0.6,
+          "tunable": true,
+          "group": "cloth",
+          "min": 0.0,
+          "max": 1.5,
+          "step": 0.05
+        },
+        "cloth_friction": {
+          "value": 0.65,
+          "tunable": true,
+          "group": "cloth",
+          "min": 0.0,
+          "max": 1.5,
+          "step": 0.05
+        },
+        "substeps": {
+          "value": 6,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "iterations": {
+          "value": 8,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "body_contact_radius": {
+          "value": 0.004,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "settle_steps": {
+          "value": 10,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "preserve_rest_angles": {
+          "value": false,
+          "tunable": false,
+          "group": "cloth"
+        }
+      },
+      "metrics": {
+        "max_penetration_mm": 2.0,
+        "max_stretch_ratio": 0.35,
+        "max_pin_drift_mm": 1.0
+      }
+    },
+    "sleeves": {
+      "template": "NEDO_CANVAS_BALANCED",
+      "parameters": {
+        "density": {
+          "value": 0.5,
+          "tunable": true,
+          "group": "cloth",
+          "min": 0.05,
+          "max": 0.8,
+          "step": 0.05
+        },
+        "tri_ke": {
+          "value": 35.0,
+          "tunable": true,
+          "group": "cloth",
+          "min": 1.0,
+          "max": 200.0,
+          "step": 1.0
+        },
+        "tri_ka": {
+          "value": 60.0,
+          "tunable": true,
+          "group": "cloth",
+          "min": 1.0,
+          "max": 200.0,
+          "step": 1.0
+        },
+        "edge_ke": {
+          "value": 0.008,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "friction": {
+          "value": 0.7,
+          "tunable": true,
+          "group": "cloth",
+          "min": 0.0,
+          "max": 1.5,
+          "step": 0.05
+        },
+        "cloth_friction": {
+          "value": 0.75,
+          "tunable": true,
+          "group": "cloth",
+          "min": 0.0,
+          "max": 1.5,
+          "step": 0.05
+        },
+        "substeps": {
+          "value": 6,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "iterations": {
+          "value": 8,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "body_contact_radius": {
+          "value": 0.004,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "settle_steps": {
+          "value": 10,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "preserve_rest_angles": {
+          "value": false,
+          "tunable": false,
+          "group": "cloth"
+        }
+      },
+      "metrics": {
+        "max_penetration_mm": 2.0,
+        "max_stretch_ratio": 0.35,
+        "max_pin_drift_mm": 1.0
+      }
+    },
+    "cape": {
+      "template": "NEDO_COTTON_BALANCED",
+      "parameters": {
+        "density": {
+          "value": 0.2,
+          "tunable": true,
+          "group": "cloth",
+          "min": 0.05,
+          "max": 0.8,
+          "step": 0.05
+        },
+        "tri_ke": {
+          "value": 12.0,
+          "tunable": true,
+          "group": "cloth",
+          "min": 1.0,
+          "max": 200.0,
+          "step": 1.0
+        },
+        "tri_ka": {
+          "value": 24.0,
+          "tunable": true,
+          "group": "cloth",
+          "min": 1.0,
+          "max": 200.0,
+          "step": 1.0
+        },
+        "edge_ke": {
+          "value": 0.001,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "friction": {
+          "value": 0.6,
+          "tunable": true,
+          "group": "cloth",
+          "min": 0.0,
+          "max": 1.5,
+          "step": 0.05
+        },
+        "cloth_friction": {
+          "value": 0.65,
+          "tunable": true,
+          "group": "cloth",
+          "min": 0.0,
+          "max": 1.5,
+          "step": 0.05
+        },
+        "substeps": {
+          "value": 6,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "iterations": {
+          "value": 8,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "body_contact_radius": {
+          "value": 0.004,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "settle_steps": {
+          "value": 10,
+          "tunable": false,
+          "group": "cloth"
+        },
+        "preserve_rest_angles": {
+          "value": false,
+          "tunable": false,
+          "group": "cloth"
+        }
+      },
+      "metrics": {
+        "max_penetration_mm": 2.0,
+        "max_stretch_ratio": 0.35,
+        "max_pin_drift_mm": 1.0
+      }
+    }
+  }
+}

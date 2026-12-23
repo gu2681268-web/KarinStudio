@@ -1,0 +1,777 @@
+{
+  "schema": "karin-studio/project-v2",
+  "id": "kikyo_pb",
+  "name": "Kikyo_PB",
+  "character_card": "export/card/Kikyo_PB.md",
+  "params_file": "params.json",
+  "rig": {
+    "kind": "local_ik",
+    "armature": "Armature",
+    "control_rig": false
+  },
+  "metrics": {
+    "leg_len_m": 0.6384607853160157,
+    "arm_len_m": 0.42692606295041347,
+    "hips_height_m": 0.7310153954046177,
+    "armature_scale": 1.0
+  },
+  "roles": {
+    "hips": "Hips",
+    "spine": "Spine",
+    "chest": "Chest",
+    "neck": "Neck",
+    "head": "Head",
+    "left_shoulder": "Shoulder.L",
+    "right_shoulder": "Shoulder.R",
+    "left_upper_arm": "Upper_arm.L",
+    "right_upper_arm": "Upper_arm.R",
+    "left_lower_arm": "Lower_arm.L",
+    "right_lower_arm": "Lower_arm.R",
+    "left_hand": "Hand.L",
+    "right_hand": "Hand.R",
+    "left_upper_leg": "Upper_leg.L",
+    "right_upper_leg": "Upper_leg.R",
+    "left_lower_leg": "Lower_leg.L",
+    "right_lower_leg": "Lower_leg.R",
+    "left_foot": "Foot.L",
+    "right_foot": "Foot.R"
+  },
+  "actions": {
+    "clips": [
+      "Run"
+    ],
+    "base_order": [
+      "Run",
+      "Walk"
+    ]
+  },
+  "garments": [
+    {
+      "name": "coat",
+      "kind": "COAT",
+      "template": "NEDO_DENIM_BALANCED",
+      "rule": "cloth_solver",
+      "source_object": "Kikyo_Coat_baked",
+      "cloth_object": "coat_cloth",
+      "pin_group": "Support",
+      "pin_target": "Kikyo_Body_Base_baked",
+      "pin_mode": "HARD",
+      "colliders": [
+        "Kikyo_Body_Base_baked",
+        "Kikyo_Shorts_baked",
+        "Kikyo_Boots_baked"
+      ],
+      "cloth_preset": "COTTON",
+      "pins": 868
+    },
+    {
+      "name": "skirt",
+      "kind": "PLEATED_SKIRT",
+      "template": "NEDO_COTTON_BALANCED",
+      "rule": "cloth_solver",
+      "source_object": "Kikyo_Skirt_baked",
+      "cloth_object": "skirt_cloth",
+      "pin_group": "Support",
+      "pin_target": "Kikyo_Body_Base_baked",
+      "pin_mode": "HARD",
+      "colliders": [
+        "Kikyo_Body_Base_baked",
+        "Kikyo_Shorts_baked",
+        "Kikyo_Boots_baked"
+      ],
+      "cloth_preset": "COTTON",
+      "pins": 1306
+    },
+    {
+      "name": "blouse",
+      "kind": "BLOUSE",
+      "template": "NEDO_COTTON_BALANCED",
+      "rule": "cloth_solver",
+      "source_object": "Kikyo_Blouse_baked",
+      "cloth_object": "blouse_cloth",
+      "pin_group": "Support",
+      "pin_target": "Kikyo_Body_Base_baked",
+      "pin_mode": "HARD",
+      "colliders": [
+        "Kikyo_Body_Base_baked",
+        "Kikyo_Shorts_baked",
+        "Kikyo_Boots_baked"
+      ],
+      "cloth_preset": "COTTON",
+      "pins": 1188
+    }
+  ],
+  "secondary": [
+    {
+      "bone": "Skirt_SideA1.L",
+      "kind": "hair",
+      "amp_deg": 1.93,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Skirt_SideA2.L",
+      "kind": "hair",
+      "amp_deg": 2.19,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Skirt_SideA3.L",
+      "kind": "hair",
+      "amp_deg": 2.45,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Skirt_SideA1.R",
+      "kind": "hair",
+      "amp_deg": 2.71,
+      "freq": 2,
+      "lag": 2.05,
+      "shift": 0.33,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Skirt_SideA2.R",
+      "kind": "hair",
+      "amp_deg": 2.98,
+      "freq": 2,
+      "lag": 2.4,
+      "shift": 0.44,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Skirt_SideA3.R",
+      "kind": "hair",
+      "amp_deg": 3.24,
+      "freq": 2,
+      "lag": 2.75,
+      "shift": 0.0,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Skirt_SideB1.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.1,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Skirt_SideB2.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.45,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Skirt_SideB3.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.33,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Skirt_SideB1.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.44,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Skirt_SideB2.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.0,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Skirt_SideB3.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.05,
+      "shift": 0.11,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_Ahoge1",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.4,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_Ahoge2",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.75,
+      "shift": 0.33,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_Ear.L",
+      "kind": "ear",
+      "amp_deg": 3.03,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_Ear.R",
+      "kind": "ear",
+      "amp_deg": 3.44,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.11,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_Front1",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.1,
+      "shift": 0.44,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_Front2",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.45,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_Front3",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longA1",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longA2",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.33,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longA3",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.05,
+      "shift": 0.44,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longA4",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.4,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longB1.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.75,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longB2.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.1,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longB3.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.45,
+      "shift": 0.33,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longB4.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.44,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longB1.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longB2.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longB3.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.05,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_longB4.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.4,
+      "shift": 0.33,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideA1.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.75,
+      "shift": 0.44,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideA2.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.1,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideA3.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.45,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideA4.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideB2.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.33,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideC.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.44,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideB1.L",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.05,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideA1.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.4,
+      "shift": 0.11,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideA2.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 2.75,
+      "shift": 0.22,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideA3.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.1,
+      "shift": 0.33,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideA4.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 3.45,
+      "shift": 0.44,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideB2.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.0,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideC.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.11,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "Hair_SideB1.R",
+      "kind": "hair",
+      "amp_deg": 3.5,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.22,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "RibbonA_root",
+      "kind": "ribbon",
+      "amp_deg": 2.48,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.0,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "RibbonA_A1.L",
+      "kind": "ribbon",
+      "amp_deg": 2.81,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "RibbonA_A2.L",
+      "kind": "ribbon",
+      "amp_deg": 3.15,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "RibbonA_A1.R",
+      "kind": "ribbon",
+      "amp_deg": 3.49,
+      "freq": 2,
+      "lag": 2.05,
+      "shift": 0.33,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "RibbonA_A2.R",
+      "kind": "ribbon",
+      "amp_deg": 3.83,
+      "freq": 2,
+      "lag": 2.4,
+      "shift": 0.44,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "RibbonA_B1.L",
+      "kind": "ribbon",
+      "amp_deg": 4.16,
+      "freq": 2,
+      "lag": 2.75,
+      "shift": 0.0,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "RibbonA_B2.L",
+      "kind": "ribbon",
+      "amp_deg": 4.5,
+      "freq": 2,
+      "lag": 3.1,
+      "shift": 0.11,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "RibbonA_B3.L",
+      "kind": "ribbon",
+      "amp_deg": 4.5,
+      "freq": 2,
+      "lag": 3.45,
+      "shift": 0.22,
+      "axis": "X",
+      "side": 1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "RibbonA_B1.R",
+      "kind": "ribbon",
+      "amp_deg": 4.5,
+      "freq": 2,
+      "lag": 1.0,
+      "shift": 0.33,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "RibbonA_B2.R",
+      "kind": "ribbon",
+      "amp_deg": 4.5,
+      "freq": 2,
+      "lag": 1.35,
+      "shift": 0.44,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    },
+    {
+      "bone": "RibbonA_B3.R",
+      "kind": "ribbon",
+      "amp_deg": 4.5,
+      "freq": 2,
+      "lag": 1.7,
+      "shift": 0.0,
+      "axis": "X",
+      "side": -1.0,
+      "sway_deg": 0.0
+    }
+  ],
+  "export_dir": "export",
+  "textures_dir": "export/textures",
+  "textures": {
+    "M_Body": "export/textures/M_Body_4096.png",
+    "M_Costume": "export/textures/M_Costume_4096.png",
+    "M_Face": "export/textures/M_Face_4096.png",
+    "M_Face_alpha": "export/textures/M_Face_alpha_4096.png",
+    "M_Hair": "export/textures/M_Hair_1024.png",
+    "M_Hair_alpha": "export/textures/M_Hair_alpha_1024.png"
+  },
+  "materials": {
+    "M_Body": {
+      "definition": "M_Body",
+      "texture": "export/textures/M_Body_4096.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.0006
+    },
+    "M_Costume": {
+      "definition": "M_Costume",
+      "texture": "export/textures/M_Costume_4096.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.0006
+    },
+    "M_Face": {
+      "definition": "M_Face",
+      "texture": "export/textures/M_Face_4096.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.0006
+    },
+    "M_Face_alpha": {
+      "definition": "M_Face_alpha",
+      "texture": "export/textures/M_Face_alpha_4096.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.0004
+    },
+    "M_Hair": {
+      "definition": "M_Hair",
+      "texture": "export/textures/M_Hair_1024.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.00035
+    },
+    "M_Hair_alpha": {
+      "definition": "M_Hair_alpha",
+      "texture": "export/textures/M_Hair_alpha_1024.png",
+      "alpha_mode": "OPAQUE",
+      "alpha_mode_id": 0,
+      "outline_width_m": 0.00035
+    }
+  },
+  "export_glb": "export/kikyo_pb_run.glb"
+}
